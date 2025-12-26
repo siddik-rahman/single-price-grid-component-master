@@ -1,0 +1,142 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body {
+    display:grid;
+    place-items:center;
+    justify-content: center;
+    min-height:100vh;
+    align-items:center;
+    background-color: hsl(204, 43%, 93%);
+    font-family: 'Karla', sans-serif;
+    
+}
+.card {
+    display:grid;
+    grid-template-columns:1fr;
+    max-width:600px;
+    border-radius:15px; 
+    overflow:hidden;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+
+}
+
+header, .subscription, .why-us {
+    padding:40px;
+}
+header {
+    background: hsl(0, 0%, 100%);
+   
+}
+header h1 {
+    font-size:20px;
+    color:hsl(179, 62%, 43%);
+    margin-bottom:20px;
+}
+header h2 {
+    font-size:18px;
+    color:hsl(71, 73%, 54%);
+    margin-bottom:20px;
+}
+header p {
+    font-size:16px;
+    color:hsl(218, 22%, 67%);
+    margin-bottom:20px;
+    line-height:1.6;
+}
+.subscription {
+    background:hsl(179, 62%, 43%);
+    color:hsl(0, 0%, 100%);
+  
+}
+.subscription h2 {
+    font-size:18px;
+    margin-bottom:20px;
+}
+.subscription p:first-of-type {
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.subscription .price{
+  font-size:32px;
+  font-weight:700;
+  color:hsl(204, 43%, 93%);
+ 
+}
+
+   
+.subscription p {
+    font-size:16px;
+    color:hsl(204, 43%, 93%);
+    margin-bottom:20px;
+  
+}
+.subscription button {
+    background-color:hsl(71, 73%, 54%);
+    color:hsl(0, 0%, 100%);
+    border:none;
+    padding:15px;
+    border-radius:5px;
+    font-size:16px;
+    font-weight:700;
+    transition:background-color 0.3s ease;
+}
+.subscription button:hover {
+    background-color:hsl(71, 73%, 40%);
+    cursor:pointer;
+  
+}
+.why-us {
+    background-color:hsla(179, 62%, 43%,0.8);
+    color:hsl(0, 0%, 100%);
+   
+}
+.why-us h2 {
+    font-size:18px;
+    margin-bottom:20px;
+}
+.why-us ul {
+    list-style-type:none;
+    padding:0;
+    margin:0;
+    line-height:1.6;
+    font-size:16px;
+    color:hsl(204, 43%, 93%);
+}
+   
+    
+
+.subscription button {
+    width:100%;
+    background-color:hsl(71, 73%, 54%);
+}
+
+
+.subscription {
+    background-color:hsl(179, 62%, 43%);
+    color:hsl(0, 0%, 100%);
+    padding:30px;
+}
+.why-us {
+    background-color:hsla(179, 62%, 43%,0.8);
+    color:hsl(0, 0%, 100%);
+    padding:30px;
+}
+   
+.attribution {
+    display:none;
+}
+
+
+@media(min-width:768px) {
+    .card {
+       grid-template-columns:repeat(2, 1fr);
+    }
+    header {
+        grid-column:1/-1;
+    }
+}   
